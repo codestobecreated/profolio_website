@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditi Sharma — Creative Studio Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='28' font-weight='800'%3EAS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar" id="topNav">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">AS</span>
+        <span class="brand-name">Aditi Sharma</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-watermark" aria-hidden="true">ADITI</div>
+      <div class="hero-shell">
+        <div class="hero-art reveal-left">
+          <img src="assets/male_hero.png" alt="Aditi Sharma">
+        </div>
+        <div class="hero-copy reveal-right">
+          <p class="hero-script">Hi, I'm <span>Creative Mind</span></p>
+          <h1>Aditi Sharma</h1>
+          <p class="hero-role">Content Creator &amp; Developer</p>
+          <p class="hero-description">I build modern, responsive and scalable web applications using React, TypeScript and modern UI libraries. Passionate about creating beautiful user experiences and clean code.</p>
+          <p class="tools-label">Tools &amp; Software:</p>
+          <div class="hero-tools" aria-label="Tools &amp; Software">
+            <span class="tool" title="React"><img src="https://api.iconify.design/logos/react.svg" alt="React"></span>
+            <span class="tool" title="TypeScript"><img src="https://api.iconify.design/logos/typescript-icon.svg" alt="TypeScript"></span>
+            <span class="tool" title="JavaScript"><img src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"></span>
+            <span class="tool" title="Next.js"><img src="https://api.iconify.design/logos/nextjs-icon.svg" alt="Next.js"></span>
+            <span class="tool" title="Redux"><img src="https://api.iconify.design/logos/redux.svg" alt="Redux"></span>
+          </div>
+          <a class="hero-button" href="#contact">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Get In Touch</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">ABOUT ME</span>
+          <span class="script-eyebrow reveal-left">ABOUT ME</span>
+          <h2 class="section-title reveal-right">Who I Am</h2>
+        </div>
+
+        <p class="about-bio">I build modern, responsive and scalable web applications using React, TypeScript and modern UI libraries. Passionate about creating beautiful user experiences and clean code.</p>
+
+        <div class="stats-row">
+          <div class="stat-pill">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <div>
+              <strong>4+ Years</strong>
+              <small>Experience</small>
+            </div>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </span>
+            <div>
+              <strong>Remote</strong>
+              <small>Work</small>
+            </div>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <strong>India</strong>
+              <small>Based in</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="what-i-do">
+          <div class="what-heading">
+            <span class="script-sub">What I Do</span>
+            <svg class="curved-arrow" viewBox="0 0 64 28" fill="none" aria-hidden="true">
+              <path d="M4 18C18 4 38 4 56 14" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M49 16L57 14.5L53.5 7.5" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="service-icon blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+              </span>
+              <div>
+                <h3>Creative Storytelling</h3>
+                <p>I craft compelling visuals and video stories that leave a lasting emotional impact.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <span class="service-icon sky">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <div>
+                <h3>Graphic &amp; UI Design</h3>
+                <p>From social media content to merchandise &amp; posters - I bring clarity &amp; visual rhythm.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <span class="service-icon amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+              </span>
+              <div>
+                <h3>Video Editing &amp; VFX</h3>
+                <p>High quality video editing, color grading, motion graphics, and engaging social reels.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <span class="service-icon pink">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </span>
+              <div>
+                <h3>AI Content Creation</h3>
+                <p>Leveraging cutting-edge AI tools for unique digital artwork and rapid creative iteration.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section tinted-section skills-section" id="skills">
+      <div class="section-shell">
+        <div class="section-header centered">
+          <span class="watermark-text" aria-hidden="true">SKILLS</span>
+          <span class="script-eyebrow reveal-left">MY SKILLS</span>
+          <h2 class="section-title reveal-right">Technologies &amp; Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card"><img src="https://api.iconify.design/logos/react.svg" alt="React"><span>React</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/typescript-icon.svg" alt="TypeScript"><span>TypeScript</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"><span>JavaScript</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/nextjs-icon.svg" alt="Next.js"><span>Next.js</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/redux.svg" alt="Redux"><span>Redux</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/tailwindcss-icon.svg" alt="Tailwind CSS"><span>Tailwind CSS</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/simple-icons/shadcnui.svg" alt="Shadcn/UI"><span>Shadcn/UI</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/simple-icons/mui.svg" alt="MUI"><span>MUI</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/html-5.svg" alt="HTML5"><span>HTML5</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/css-3.svg" alt="CSS3"><span>CSS3</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/git-icon.svg" alt="Git"><span>Git</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/github-icon.svg" alt="GitHub"><span>GitHub</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/jira.svg" alt="Jira"><span>Jira</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/playwright.svg" alt="Playwright"><span>Playwright</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/supabase.svg" alt="Supabase"><span>Supabase</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/firebase.svg" alt="Firebase"><span>Firebase</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/storybook.svg" alt="Storybook"><span>Storybook</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/figma.svg" alt="Figma"><span>Figma</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/npm.svg" alt="npm"><span>npm</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/simple-icons/linux.svg" alt="Linux"><span>Linux</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/mdi/vs-code.svg" alt="VS Code"><span>VS Code</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/docker-icon.svg" alt="Docker"><span>Docker</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/logos/postman.svg" alt="Postman"><span>Postman</span></div>
+          <div class="skill-card"><img src="https://api.iconify.design/carbon/api.svg" alt="REST APIs"><span>REST APIs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">EXPERIENCE</span>
+          <span class="script-eyebrow reveal-left">WORK EXPERIENCE</span>
+          <h2 class="section-title reveal-right">Professional Journey</h2>
+        </div>
+
+        <div class="experience-grid">
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h3>Frontend Developer (Events Team)</h3>
+                    <p class="company">SmartTech Solutions <span>· Remote</span></p>
+                  </div>
+                  <time class="date-pill">2022 – Present</time>
+                </div>
+                <p class="timeline-desc">Worked on Conference Management (React MVP in ColdFusion), Auth routes with API, React architecture, Developer Training for Conference Management. Collaborated with cross-functional teams and delivered scalable features.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h3>Full Stack Developer</h3>
+                    <p class="company">DevCraft Technologies <span>· Remote</span></p>
+                  </div>
+                  <time class="date-pill">2019 – 2022</time>
+                </div>
+                <p class="timeline-desc">Worked on Aptify, AWS and MapleLMS, CE integration. Developed React JS associate management system and contributed to various frontend enhancements.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h3>Intern Developer</h3>
+                    <p class="company">WebX Innovations <span>· On-site</span></p>
+                  </div>
+                  <time class="date-pill">2018 – 2019</time>
+                </div>
+                <p class="timeline-desc">Learned and worked on React JS, React Native, Next.js and various modern web technologies.</p>
+              </div>
+            </article>
+          </div>
+
+          <aside class="highlights-card">
+            <h3>
+              <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z"/><path d="M19 3L19.8 5.2L22 6L19.8 6.8L19 9L18.2 6.8L16 6L18.2 5.2L19 3Z"/></svg>
+              Key Highlights
+            </h3>
+            <ul>
+              <li>4+ years of creative &amp; design experience</li>
+              <li>High engagement Youtube &amp; Reel visuals</li>
+              <li>Merchandise, poster &amp; brand design</li>
+              <li>Adobe Premiere &amp; After Effects pro</li>
+              <li>AI Image Generation &amp; Photoshop</li>
+              <li>Worked with top content creators</li>
+              <li>Strong storytelling &amp; video rhythm</li>
+              <li>Fast turnaround &amp; creative client work</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section compact-header-section" id="achievements">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">AWARDS</span>
+          <span class="script-eyebrow reveal-left">HONORS &amp; AWARDS</span>
+          <h2 class="section-title reveal-right">Achievements</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Section -->
+    <section class="section tinted-section compact-header-section" id="opensource">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">COMMUNITY</span>
+          <span class="script-eyebrow reveal-left">COMMUNITY WORK</span>
+          <h2 class="section-title reveal-right">Open Source</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section tinted-section projects-section" id="projects">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">PROJECTS</span>
+          <span class="script-eyebrow reveal-left">FEATURED PROJECTS</span>
+          <h2 class="section-title reveal-right">My Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>PortfolioXAI Frontend</h3>
+            <p>AI powered portfolio builder with job optimizer, resume import and multiple templates.</p>
+            <div class="tags">
+              <span>Next.js</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Prisma</span>
+            </div>
+            <a class="project-link" href="https://portfolioxai.com/" target="_blank" rel="noopener noreferrer">
+              View Project
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <h3>Conference Management (React MVP)</h3>
+            <p>Built React MVP in ColdFusion with auth routes, session management and more.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>ColdFusion</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>React UI Components Library</h3>
+            <p>Reusable UI components with Tailwind v4, ShadCN and design tokens.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>TailwindCSS</span>
+              <span>ShadCN/UI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+      <div class="section-shell">
+        <div class="section-header">
+          <span class="watermark-text" aria-hidden="true">EDUCATION</span>
+          <span class="script-eyebrow reveal-left">EDUCATION</span>
+          <h2 class="section-title reveal-right">My Education</h2>
+        </div>
+
+        <article class="education-card">
+          <span class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </span>
+          <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>University / College Name</p>
+            <time>2015 – 2018</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section tinted-section contact-section" id="contact">
+      <div class="section-shell">
+        <div class="section-header centered">
+          <span class="watermark-text" aria-hidden="true">CONTACT</span>
+          <span class="script-eyebrow reveal-left">GET IN TOUCH</span>
+          <h2 class="section-title reveal-right">Let's Work Together <span class="title-heart" aria-hidden="true">♥</span></h2>
+          <p class="contact-subtitle">I'm always open to new opportunities, freelance projects and creative collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details-card">
+            <h3><span class="dot"></span>Contact Details</h3>
+            <div class="contact-item">
+              <span class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">EMAIL</span>
+                <a href="mailto:email@example.com">email@example.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">PHONE</span>
+                <a href="tel:+14155550192">+1 (415) 555-0192</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">LOCATION</span>
+                <span>San Francisco, CA</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="contactName">YOUR NAME <span class="req">*</span><input id="contactName" name="name" type="text" required placeholder="John Doe"></label>
+              <label for="contactEmail">YOUR EMAIL <span class="req">*</span><input id="contactEmail" name="email" type="email" required placeholder="john@example.com"></label>
+            </div>
+            <div class="form-row">
+              <label for="contactPhone">PHONE (OPTIONAL)<input id="contactPhone" name="phone" type="tel" placeholder="+1 (555) 000-0000"></label>
+              <label for="contactSubject">SUBJECT (OPTIONAL)<input id="contactSubject" name="subject" type="text" placeholder="General Inquiry"></label>
+            </div>
+            <label for="contactMessage">MESSAGE <span class="req">*</span><textarea id="contactMessage" name="message" required placeholder="Hi, I visited your portfolio and would love to connect."></textarea></label>
+            <button type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Send Message
+            </button>
+            <p class="form-status" id="formStatus">Thank you! Your message has been sent.</p>
+          </form>
+        </div>
+
+        <!-- Quote Banner -->
+        <div class="quote-banner">
+          <span class="quote-circle left" aria-hidden="true"></span>
+          <span class="quote-circle right" aria-hidden="true"></span>
+          <p class="quote-text">"Every Great Design Tells A Story"</p>
+          <p class="quote-sub">CRAFTED WITH PASSION <span class="quote-heart" aria-hidden="true">♥</span> &amp; CREATIVITY</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="footer-badge">AS</span>
+      <strong>Aditi Sharma</strong>
+      <span class="sep">|</span>
+      <span class="footer-role">Content Creator &amp; Developer</span>
+    </div>
+    <p class="footer-copy">Built with <span aria-label="love">❤️</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
