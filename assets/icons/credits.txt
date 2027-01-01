@@ -1,0 +1,5 @@
+Technology icons sourced through Iconify (https://icon-sets.iconify.design/).
+Logos by Gil Barbara (https://github.com/gilbarbara/logos), CC0.
+Linux by Simple Icons (https://simpleicons.org), CC0.
+API by IBM Carbon and VS Code by Material Design Icons (Pictogrammers), Apache License 2.0.
+All trademarks belong to their respective owners.

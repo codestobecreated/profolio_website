@@ -2,6 +2,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
   if (menuToggle && navLinks) {
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && navLinks.classList.contains("open")) {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.focus();
+      }
+    });
     menuToggle.addEventListener("click", () => {
       const open = navLinks.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(open));
@@ -79,6 +86,7 @@ if (projectFilters) {
   filters.forEach(button => {
     button.addEventListener("click", () => {
       const category = button.dataset.filter;
+      document.querySelector(".video-control").hidden = !["0","1"].includes(category);
       filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
       cards.forEach(card => {
         card.hidden = category !== "0" && card.dataset.kind !== category;
@@ -90,13 +98,25 @@ if (projectFilters) {
 const gideonPreview = document.querySelector("#gideon");
 if (gideonPreview) {
   const videos = gideonPreview.querySelectorAll("video");
-  const visibility = new IntersectionObserver(([entry]) => {
+  const button = document.querySelector(".video-control");
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let enabled = !motion.matches;
+  let visible = false;
+  function syncVideos() {
+    button.textContent = enabled ? "Pause video previews" : "Play video previews";
     videos.forEach(video => {
-      if (entry.isIntersecting) {
-        video.muted = true;
-        video.play().catch(() => { /* Keep the poster if autoplay is blocked. */ });
-      } else video.pause();
+      video.muted = true;
+      if (visible && enabled) video.play().catch(() => {});
+      else video.pause();
     });
+  }
+  button.hidden = false;
+  button.addEventListener("click", () => { enabled = !enabled; syncVideos(); });
+  motion.addEventListener("change", () => { enabled = !motion.matches; syncVideos(); });
+  syncVideos();
+  const visibility = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    syncVideos();
   });
   visibility.observe(gideonPreview);
 }
