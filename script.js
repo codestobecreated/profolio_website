@@ -1,31 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // White (light) default + Black (dark) theme toggle
-  const themeToggle = document.getElementById("themeToggle");
-  const themeIcon = document.getElementById("themeIcon");
-  const themeLabel = document.getElementById("themeLabel");
-  const applyTheme = (theme) => {
-    const isDark = theme === "dark";
-    if (isDark) {
-      document.documentElement.setAttribute("data-theme", "dark");
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-    }
-    if (themeIcon) themeIcon.textContent = isDark ? "☀️" : "🌙";
-    if (themeLabel) themeLabel.textContent = isDark ? "White" : "Black";
-  };
-
-  const savedTheme = localStorage.getItem("portfolio-theme") || "light";
-  applyTheme(savedTheme);
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-      const next = current === "dark" ? "light" : "dark";
-      localStorage.setItem("portfolio-theme", next);
-      applyTheme(next);
-    });
-  }
-
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
   if (menuToggle && navLinks) {
@@ -59,13 +32,72 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", updateNav, { passive: true });
   updateNav();
 
+  const endpoint = ""; // Google Apps Script web app URL ending in /exec
   const form = document.getElementById("contactForm");
   const status = document.getElementById("formStatus");
-  if (form && status) {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      status.style.display = "block";
-      form.reset();
-    });
+  const submit = form.querySelector("button");
+  const show = (message, ok = false) => {
+    status.textContent = message;
+    status.style.display = "block";
+    status.style.color = ok ? "#047857" : "#9a3412";
+  };
+  if (!endpoint) {
+    submit.hidden = true;
+    show("Online enquiries are not connected yet. Please use the email link below.");
   }
+  let requestId;
+  form.addEventListener("input", () => { requestId = null; });
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (!endpoint || submit.disabled) return;
+    const data = new URLSearchParams(new FormData(form));
+    requestId ||= crypto.randomUUID();
+    data.set("requestId", requestId);
+    const controls = Array.from(form.elements);
+    controls.forEach(control => control.disabled = true);
+    show("Sending…");
+    try {
+      const response = await fetch(endpoint, {method:"POST", body:data, credentials:"omit", signal:AbortSignal.timeout(30000)});
+      if (!response.ok || (await response.json()).ok !== true) throw new Error();
+      show("Thanks! Your enquiry has been received.", true);
+      form.reset();
+      requestId = null;
+    } catch {
+      show("We couldn’t confirm receipt. Wait a minute and retry, or email Vijaykumar directly.");
+    } finally {
+      controls.forEach(control => control.disabled = false);
+    }
+  });
+
 });
+
+const projectFilters = document.querySelector(".work-filter");
+if (projectFilters) {
+  const cards = document.querySelectorAll(".work-grid .work");
+  const filters = projectFilters.querySelectorAll("button");
+  projectFilters.hidden = false;
+  filters.forEach(button => {
+    button.addEventListener("click", () => {
+      const category = button.dataset.filter;
+      filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+      cards.forEach(card => {
+        card.hidden = category !== "0" && card.dataset.kind !== category;
+      });
+    });
+  });
+}
+
+const gideonPreview = document.querySelector("#gideon");
+if (gideonPreview) {
+  const videos = gideonPreview.querySelectorAll("video");
+  const visibility = new IntersectionObserver(([entry]) => {
+    videos.forEach(video => {
+      if (entry.isIntersecting) {
+        video.muted = true;
+        video.play().catch(() => { /* Keep the poster if autoplay is blocked. */ });
+      } else video.pause();
+    });
+  });
+  visibility.observe(gideonPreview);
+}
+document.getElementById("footerYear").textContent = new Date().getFullYear();
