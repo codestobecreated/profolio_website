@@ -1498,3 +1498,46 @@ a.work h3 span { display:grid; place-items:center; width:34px; height:34px; back
 .contact-note, .direct-email { font-size:13px; line-height:1.55; color:var(--text-muted); }
 .direct-email { display:inline-block; margin-top:12px; color:var(--accent-strong); font-weight:650; }
 #contactForm button:disabled { opacity:.65; cursor:wait; }
+
+.quick-contact {
+  position:fixed;
+  z-index:40;
+  right:max(18px,env(safe-area-inset-right));
+  bottom:calc(24px + env(safe-area-inset-bottom));
+  display:grid;
+  gap:12px;
+}
+.quick-contact a {
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:#0369bc;
+  color:white;
+  box-shadow:0 4px 16px #0c31562b,0 0 0 2px white;
+}
+.quick-contact a:first-child { background:#119d54; }
+.quick-contact svg { width:54%; }
+.quick-contact span {
+  position:absolute;
+  right:calc(100% + 12px);
+  background:#0f172a;
+  padding:7px 12px;
+  border-radius:9px;
+  font-size:13px;
+  font-weight:600;
+  pointer-events:none;
+  opacity:0;
+}
+.quick-contact a:is(:hover,:focus-visible) span { opacity:1; }
+.quick-contact a:focus-visible { outline:3px solid #0f172a; outline-offset:4px; }
+@media(max-width:1320px) {
+  .quick-contact { right:12px; bottom:calc(14px + env(safe-area-inset-bottom)); gap:10px; }
+  .quick-contact a { width:44px; height:44px; }
+  .footer { padding-bottom:calc(114px + env(safe-area-inset-bottom)); }
+  body:has(#contactForm:focus-within) .quick-contact { display:none; }
+}
+@media(hover:none) { .quick-contact span { display:none; } }
+@media print { .quick-contact { display:none; } }
