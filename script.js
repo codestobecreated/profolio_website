@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", updateNav, { passive: true });
   updateNav();
 
-  const endpoint = ""; // Google Apps Script web app URL ending in /exec
+  const endpoint = "https://script.google.com/macros/s/AKfycbxiX86w5Py9WOR77u-UB-K3lano8u1EYIMd-e32KombUDxHwuMvgwZgLECMDVa2PzO8/exec"; // Google Apps Script web app URL ending in /exec
   const form = document.getElementById("contactForm");
   const status = document.getElementById("formStatus");
   const submit = form.querySelector("button");
